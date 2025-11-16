@@ -14,18 +14,36 @@ namespace RescueMyCat
     [HarmonyPatch(typeof(Geyser), "OnSpawn")]
     internal class ChangeCoolStemaVent
     {
-        private static void Postfix(Geyser __instance, ref ElementEmitter ___emitter)
+        private static void Postfix(Geyser __instance)
         {
-            Geyser comp1 = __instance.GetComponent<Geyser>();
-            
-            string name = GeyserConfigurator.FindType(comp1.configuration.typeId).id;
+            Debug.Log("KNOWB : 1");
+            Geyser geyser = __instance.GetComponent<Geyser>();
+            Debug.Log("KNOWB : 2");
+            string name = GeyserConfigurator.FindType(geyser.configuration.typeId).id;
             Debug.Log("KNOWB : Geyser : " + name);
             if(name == "steam")
             {
                 Debug.Log("KNOWB : Steam Detected : " + name);
-                comp1.configuration.geyserType.element = SimHashes.Water;
-                comp1.configuration.geyserType.temperature = 293.15f;
-                ___emitter.outputElement = new ElementConverter.OutputElement(50f, SimHashes.Water, 293.15f, outputElementOffsetx: ((float)comp1.outputOffset.x), outputElementOffsety: ((float)comp1.outputOffset.y), addedDiseaseIdx: comp1.configuration.GetDiseaseIdx(), addedDiseaseCount: Mathf.RoundToInt((float)comp1.configuration.GetDiseaseCount() * comp1.configuration.GetEmitRate()));
+                // 1. Change geyser setting : no effect to function, but changes description
+                geyser.configuration.geyserType.element = SimHashes.Water;  // change steam to water
+                geyser.configuration.geyserType.temperature = 293.15f; // 20 Celcius
+
+                // 2. Change geyser's actual output function
+                var emitter = __instance.GetComponent<ElementEmitter>();
+                if (emitter == null)
+                {
+                    Debug.Log("KNOWB : Can not find ElementEmitter");
+                    return;
+                }
+                emitter.outputElement = new ElementConverter.OutputElement(
+                    geyser.configuration.GetEmitRate(),//EmitRate 
+                    geyser.configuration.geyserType.element,//Element
+                    geyser.configuration.geyserType.temperature,// Temp
+                    false, //useEntityTemperature
+                    false, //storeOutput
+                    outputElementOffsetx: ((float)geyser.outputOffset.x), outputElementOffsety: ((float)geyser.outputOffset.y),
+                    addedDiseaseIdx: geyser.configuration.GetDiseaseIdx(),
+                    addedDiseaseCount: Mathf.RoundToInt((float)geyser.configuration.GetDiseaseCount() * geyser.configuration.GetEmitRate()));
             }
         }
     }
