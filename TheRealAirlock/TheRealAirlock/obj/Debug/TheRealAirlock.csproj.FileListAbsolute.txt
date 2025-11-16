@@ -77,12 +77,7 @@ C:\Users\knowb\SynologyDrive\C#\TheRealAirlock\TheRealAirlock\bin\Debug\Newtonso
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\TheRealAirlock.dll.config
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\TheRealAirlock.dll
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\TheRealAirlock.pdb
-C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\0Harmony.dll
-C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\Assembly-CSharp-firstpass.dll
-C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\Assembly-CSharp.dll
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\Newtonsoft.Json.dll
-C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\UnityEngine.CoreModule.dll
-C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\UnityEngine.dll
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\UnityEngine.UI.dll
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\UnityEngine.UIModule.dll
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\FMODUnity.dll
@@ -146,7 +141,8 @@ C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\UnityEngine.ARMod
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\UnityEngine.InputModule.dll
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\Unity.Timeline.dll
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\bin\Debug\Newtonsoft.Json.xml
-C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\obj\Debug\TheRealAirlock.csprojAssemblyReference.cache
-C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\obj\Debug\TheRealAirlock.csproj.CopyComplete
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\obj\Debug\TheRealAirlock.dll
 C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\obj\Debug\TheRealAirlock.pdb
+C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\obj\Debug\TheRealAirlock.csproj.AssemblyReference.cache
+C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\obj\Debug\TheRealAirlock.csproj.CoreCompileInputs.cache
+C:\VCF\ONI_Custom_Mods\TheRealAirlock\TheRealAirlock\obj\Debug\TheRealA.86AABECE.Up2Date

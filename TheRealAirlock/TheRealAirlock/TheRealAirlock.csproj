@@ -61,7 +61,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="GeneShuffler.cs" />
+    <Compile Include="LimitValve.cs" />
     <Compile Include="Speed.cs" />
     <Compile Include="TheRealAirlock_SetSimState.cs" />
     <Compile Include="TheRealAirlock_OnPrefabInit.cs" />
