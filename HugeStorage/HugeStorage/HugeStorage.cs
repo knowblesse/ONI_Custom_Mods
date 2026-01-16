@@ -139,6 +139,9 @@ namespace HugeStorage
                                 component3.capacityKG *= 2;
                                 Debug.Log("HUGE : ConduitConsummer changed x2");
                                 break;
+                            case "CO2EngineConfig":
+                                component3.capacityKG *= 2;
+                                break;
                         }
                     }
 
